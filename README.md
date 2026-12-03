@@ -37,11 +37,6 @@ AxUdio DSP — универсальный музыкальный движок (�
 * **AxUdio audio×card** — формирует готовый к воспроизведению буфер данных и отправляет его на финальный модуль вывода.
 * **AxUdio A×Audio××** — модуль вывода звука. Основан на низкоуровневом API AAudio (C++) с применением вспомогательного слоя AAudio××. Обеспечивает универсальный вывод звука на платформах Android, Linux и Windows.
 
-### 📄 Лицензия и Отказ от ответственности
-Авторская концепция и архитектура данного проекта принадлежат автору репозитория.
-
-Данное программное обеспечение предоставляется «КАК ЕСТЬ» (AS IS), без каких-либо явных или подразумеваемых гарантий. Автор не несет никакой ответственности за любые прямые, косвенные, случайные или иные убытки, возникшие в результате использования или невозможности использования данного программного обеспечения.
-
 ---
 
 ## 🇬🇧 AxUdio <a name="axudio-en"></a>
@@ -64,11 +59,6 @@ The execution order flows sequentially from top to bottom through the following 
 * **AxUdio b××itAanalysis** — Analyzes bitrate data and feeds the analytical metrics to secondary scripts.
 * **AxUdio audio×card** — Prepares the finalized audio buffer and sends it directly to AxUdio A×Audio××.
 * **AxUdio A×Audio××** — The core audio output backend based on AAudio (C++) and the AAudio×× helper layer. Provides universal audio output across Android, Linux, and Windows.
-
-### 📄 License and Disclaimer
-The original concept and system architecture of this project belong to the repository author.
-
-This software is provided "AS IS", without warranty of any kind, express or implied. In no event shall the author be held liable for any claim, damages, or other liability arising from, out of, or in connection with the software or the use or other dealings in the software.
 
 > Не факт что проект может быть довелен до ума мной
 > Но я попробую. Может получить зделать что типо движка свого для музыку
